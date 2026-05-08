@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-50;
+  }
+}
+
+.brutal-border {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 4px 4px 0px rgba(99, 102, 241, 0.5);
+}
+
+.glass-panel {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
